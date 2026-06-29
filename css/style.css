@@ -1,0 +1,99 @@
+/* =====================================================
+   APP DE CLIMA — style.css
+   ===================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f7f5f0;
+  color: #1b2230;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #5b6472;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+#search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#city-input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid rgba(27, 34, 48, 0.15);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+#search-form button {
+  padding: 12px 20px;
+  background-color: #2d5bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#search-form button:hover {
+  opacity: 0.9;
+}
+
+.status-message {
+  color: #5b6472;
+  font-size: 0.9rem;
+  min-height: 20px;
+  margin-bottom: 10px;
+}
+
+.status-message.error {
+  color: #ff6b4a;
+  font-weight: 600;
+}
+
+/* --- Card de resultado --- */
+.weather-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(27, 34, 48, 0.1);
+  border-radius: 14px;
+  padding: 30px 20px;
+  margin-top: 10px;
+}
+
+.weather-card.hidden {
+  display: none;
+}
+
+.weather-icon {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+.temperature {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
